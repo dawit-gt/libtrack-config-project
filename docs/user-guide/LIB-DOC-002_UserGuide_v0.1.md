@@ -4,8 +4,6 @@
 |---|---|---|---|---|
 | LIB-DOC-002 | 0.1 | Draft | Ebawak Gebisa | 2026-12-22 |
 
-> Draft based on the requirements. Check it against the working app before approval.
-
 ## What you need
 A web browser and a LibTrack account.
 
